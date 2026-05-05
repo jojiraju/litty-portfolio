@@ -289,7 +289,7 @@ export default function Portfolio() {
               <div style={{
                 position: 'absolute',
                 inset: 0,
-                background: 'linear-gradient(to bottom, rgba(5, 5, 5, 0.7) 0%, transparent 30%, transparent 70%, rgba(5, 5, 5, 0.9) 100%)',
+                background: 'linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 20%, transparent 50%, rgba(0, 0, 0, 0.4) 80%, rgba(0, 0, 0, 0.9) 100%)',
                 pointerEvents: 'none'
               }}></div>
             </div>
