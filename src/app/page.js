@@ -491,7 +491,7 @@ export default function Portfolio() {
                 style={{ padding: '30px', height: '100%' }}
               >
                 <div style={{ color: 'var(--accent-primary)', marginBottom: '10px', fontSize: '0.875rem' }}>2024</div>
-                <h4 style={{ fontSize: '1.25rem', marginBottom: '8px' }}>MASTER OF ARTS</h4>
+                <h4 style={{ fontSize: '1.25rem', marginBottom: '8px' }}>MA ENGLISH LITERATURE</h4>
                 <p style={{ color: 'var(--text-secondary)', marginBottom: '16px' }}>Naipunnya Institute of Management and Information Thrissur</p>
               </motion.div>
             </motion.div>
