@@ -234,10 +234,10 @@ export default function Portfolio() {
               <span className="text-gradient">Litty Wilson</span>
             </motion.h1>
             <motion.h2 variants={fadeUpVariant} style={{ fontSize: '1.5rem', color: 'var(--text-secondary)', fontWeight: 400 }}>
-              Social Media Manager & English Professional
+              English Language & Literature Teacher
             </motion.h2>
             <motion.p variants={fadeUpVariant} style={{ fontSize: '1.1rem', color: 'var(--text-secondary)', maxWidth: '600px', lineHeight: 1.8 }}>
-              Motivated student with a solid educational foundation and strong technical skills in various software applications. Highly organized with exceptional time management abilities, ready to contribute to diverse professional environments.
+              To contribute as an English tutor by utilizing strong communication and instructional skills to support student learning, progress, and overall academic success.
             </motion.p>
 
             <motion.div variants={fadeUpVariant} style={{ display: 'flex', gap: '16px', marginTop: '20px', flexWrap: 'wrap' }}>
@@ -470,7 +470,7 @@ export default function Portfolio() {
             style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '30px' }}
           >
 
-            <motion.div variants={fadeUpVariant}>
+            {/* <motion.div variants={fadeUpVariant}>
               <motion.div
                 className="glass-panel"
                 variants={hoverEffect}
@@ -481,7 +481,7 @@ export default function Portfolio() {
                 <h4 style={{ fontSize: '1.25rem', marginBottom: '8px' }}>B.ED IN ENGLISH</h4>
                 <p style={{ color: 'var(--text-secondary)', marginBottom: '16px' }}>PGP College of Education, Namakkal, Tamil Nadu</p>
               </motion.div>
-            </motion.div>
+            </motion.div> */}
 
             <motion.div variants={fadeUpVariant}>
               <motion.div
