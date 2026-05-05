@@ -518,7 +518,7 @@ export default function Portfolio() {
               >
                 <div style={{ color: 'var(--accent-primary)', marginBottom: '10px', fontSize: '0.875rem' }}>2019</div>
                 <h4 style={{ fontSize: '1.25rem', marginBottom: '8px' }}>DHSC</h4>
-                <p style={{ color: 'var(--text-secondary)', marginBottom: '16px' }}>Emor Girls Higher Secondary School Vazhikkadavu, Kerala</p>
+                <p style={{ color: 'var(--text-secondary)', marginBottom: '16px' }}>EMOR Girls Higher Secondary School Vazhikkadavu, Kerala</p>
               </motion.div>
             </motion.div>
 
